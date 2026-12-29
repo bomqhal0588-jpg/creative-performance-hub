@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>창의성과 허브 | Creative Performance Hub</title>
+<meta name="description" content="경영평가 · 혁신 · 시민서비스 업무 참고자료">
+<style>/* INLINE_CSS */</style>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 이동</a>
+<div class="layout">
+<aside class="sidebar" aria-label="메인 탐색">
+  <a class="brand" href="#home"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span><b>창의성과 허브</b><small>CREATIVE PERFORMANCE</small></span></a>
+  <nav id="navigation" class="nav"></nav>
+  <div class="sidefoot"><span class="status-dot"></span> 공개 시범본 <span class="version">v0.1</span><p>비공개 자료는 현재 포함하지 않습니다.</p><button class="text-button" id="about">자료 이용 안내 ↗</button></div>
+</aside>
+<div class="workspace">
+<header class="top"><div><span class="crumb">업무지원</span><span class="sep">/</span><span id="breadcrumb">홈</span></div><button id="savedTop" class="top-bookmark" type="button"><span aria-hidden="true">☆</span> 저장한 자료 <b id="savedCount">0</b></button></header>
+<main id="main" tabindex="-1">
+<section class="hero" id="hero">
+ <div class="hero-content"><p class="eyebrow">창의성과팀 · 업무지원 라이브러리</p><h1>일은 줄이고,<br>성과의 판은 키웁니다.</h1><p class="hero-copy">경영평가 작성 방향부터 정책환경, 성과 활용까지.<br>필요한 참고자료를 한곳에서 찾아 업무에 활용하세요.</p><div class="hero-stats"><div><strong id="total">0</strong><span>참고자료</span></div><div><strong id="indicators">0</strong><span>지표 작성영역</span></div><div><strong id="policyCount">0</strong><span>정책 분석</span></div></div></div>
+ <div class="hero-graphic" aria-hidden="true"><div class="orb"></div><div class="orbit"></div><div class="tile tile-a"><span>평가</span><div class="bars"><i></i><i></i><i></i><i></i></div></div><div class="tile tile-b"><span>성과</span><div class="fake-lines"><i></i><i></i><i></i></div></div><div class="tile tile-c"><span>활용</span><div class="mini-check">✓</div></div></div>
+</section>
+<section id="quick" class="quick"><div class="section-heading"><div><h2>어떤 자료가 필요하신가요?</h2><p>업무 분야별로 정리한 참고자료</p></div></div><div id="categoryCards" class="category-grid"></div></section>
+<section id="library" class="library">
+<div class="section-heading results-heading"><div><h2 id="listTitle">추천 자료</h2><p id="listSubtitle">보고서 작성 시 먼저 확인하면 좋은 자료</p></div><button id="viewAll" class="text-button" type="button">전체 자료 보기 →</button></div>
+<div class="searchbar"><span class="search-icon" aria-hidden="true"></span><input id="query" type="search" placeholder="자료 검색 (예: 환류, 시설활성화, AI)" aria-label="자료 검색"><button id="clear" type="button" class="clear" hidden>지우기</button><span class="key-hint">검색</span></div>
+<div id="chips" class="chips" aria-label="자료 분류"></div>
+<div class="resultmeta"><span id="resultCount" aria-live="polite"></span><label>정렬 <select id="sort"><option value="default">추천순</option><option value="title">제목순</option></select></label></div>
+<div id="resultList" class="result-grid"></div>
+</section>
+<div class="note"><span class="note-icon">i</span><div><b>자료 이용 유의사항</b><p>이 플랫폼은 작성 참고자료입니다. 가상 사례는 공단의 실제 실적이 아니며, 경영평가 지표별 내용은 확정 편람을 우선합니다. 내부 문서·평가결과·개인정보의 등록과 조회 기능은 별도 승인 환경에서 구축할 예정입니다.</p></div></div>
+<footer>Creative Performance Hub <span>·</span> 공개 시범본 v0.1 <span>·</span> 작성 참고자료 / 실제 실적 아님</footer>
+</main>
+</div>
+</div>
+<dialog id="detail" aria-labelledby="detailTitle"><div class="dialog-header"><div id="detailKind"></div><button class="close" id="closeDetail" aria-label="닫기">×</button></div><div class="dialog-body"><h2 id="detailTitle"></h2><p id="detailSummary"></p><div id="detailTags" class="tags"></div><div id="detailSections"></div><div id="detailSource"></div></div><div class="dialog-footer"><button id="saveDetail" class="secondary-btn" type="button">☆ 저장</button><button id="copyDetail" class="primary-btn" type="button">전체 내용 복사</button></div></dialog>
+<div id="toast" class="toast" role="status" hidden></div>
+<script id="hub-data" type="application/json">/* INLINE_DATA */</script>
+<script>/* INLINE_JS */</script>
+</body></html>
